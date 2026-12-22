@@ -1,20 +1,20 @@
 ** Drc report for 34_richa_c3_servo_sonar.kicad_pcb **
-** Created on 2026-12-22T15:03:13+0100 **
+** Created on 2026-12-22T16:14:09+0100 **
 ** Report includes: Errors **
 
 ** Found 18 DRC violations **
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(202,7570 mm, 114,7690 mm): Polygon on F.Mask
-    @(200,9251 mm, 112,9896 mm): Track [gpio_09] on F.Cu, length 6,5453 mm
+    @(200,9251 mm, 112,9896 mm): Track [Net-(J6-Pin_3)] on F.Cu, length 6,5453 mm
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(202,7570 mm, 114,8145 mm): Polygon on F.Mask
-    @(200,9251 mm, 112,9896 mm): Track [gpio_09] on F.Cu, length 6,5453 mm
+    @(200,9251 mm, 112,9896 mm): Track [Net-(J6-Pin_3)] on F.Cu, length 6,5453 mm
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
     @(202,7570 mm, 114,9018 mm): Polygon on F.Mask
-    @(200,9251 mm, 112,9896 mm): Track [gpio_09] on F.Cu, length 6,5453 mm
+    @(200,9251 mm, 112,9896 mm): Track [Net-(J6-Pin_3)] on F.Cu, length 6,5453 mm
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(216,8570 mm, 136,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0

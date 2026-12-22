@@ -1,5 +1,5 @@
 ** Drc report for 33_richa_c3_pannel.kicad_pcb **
-** Created on 2026-12-22T15:02:59+0100 **
+** Created on 2026-12-22T16:13:55+0100 **
 ** Report includes: Errors **
 
 ** Found 20 DRC violations **
@@ -11,13 +11,13 @@
     Local override; error
     @(216,8570 mm, 146,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
     @(206,3170 mm, 117,3690 mm): PTH pad 1 [GND] of J2
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(219,3570 mm, 153,8690 mm): Zone [GND] on B.Cu, priority 0
-    @(206,3170 mm, 117,3690 mm): PTH pad 1 [GND] of J2
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(216,8570 mm, 146,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(206,3170 mm, 117,3690 mm): PTH pad 1 [GND] of J2
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(219,3570 mm, 153,8690 mm): Zone [GND] on B.Cu, priority 0
     @(206,3170 mm, 117,3690 mm): PTH pad 1 [GND] of J2
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error

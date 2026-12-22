@@ -1,15 +1,15 @@
-ERC report (2026-12-22T15:02:16+0100, Encoding UTF8)
+ERC report (2026-12-22T16:13:10+0100, Encoding UTF8)
 Report includes: Errors
 
 ***** Sheet /
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(97,79 mm, 31,75 mm): Symbol U1 Pin 5V [5V, Power input, Line]
+    @(167,64 mm, 78,74 mm): Symbol U1 Pin 5V [5V, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(97,79 mm, 34,29 mm): Symbol U1 Pin 3.3 [3V3, Power input, Line]
+    @(167,64 mm, 81,28 mm): Symbol U1 Pin 3.3 [3V3, Power input, Line]
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(97,79 mm, 59,69 mm): Symbol U1 Pin G [GND, Power input, Line]
+    @(167,64 mm, 106,68 mm): Symbol U1 Pin G [GND, Power input, Line]
 
  ** ERC messages: 3  Errors 3  Warnings 0

@@ -1,13 +1,17 @@
 ** Drc report for 40_richa_c3_vlx.kicad_pcb **
-** Created on 2026-12-22T15:03:42+0100 **
+** Created on 2026-12-22T16:14:38+0100 **
 ** Report includes: Errors **
 
 ** Found 23 DRC violations **
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(219,3570 mm, 140,8690 mm): Zone [GND] on B.Cu, priority 0
+    @(202,8770 mm, 110,0690 mm): PTH pad 2 [GND] of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(216,8570 mm, 133,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
     @(202,8770 mm, 110,0690 mm): PTH pad 2 [GND] of J1
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(216,8570 mm, 133,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
     @(202,8770 mm, 110,0690 mm): PTH pad 2 [GND] of J1
@@ -18,26 +22,22 @@
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(219,3570 mm, 140,8690 mm): Zone [GND] on B.Cu, priority 0
-    @(202,8770 mm, 110,0690 mm): PTH pad 2 [GND] of J1
+    @(201,7770 mm, 104,9690 mm): PTH pad 1 [GND] of J2
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(216,8570 mm, 133,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(201,7770 mm, 104,9690 mm): PTH pad 1 [GND] of J2
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
     Local override; error
     @(216,8570 mm, 133,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
     @(201,7770 mm, 104,9690 mm): PTH pad 1 [GND] of J2
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(216,8570 mm, 133,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(201,7770 mm, 104,9690 mm): PTH pad 1 [GND] of J2
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
     @(219,3570 mm, 140,8690 mm): Zone [GND] on B.Cu, priority 0
-    @(201,7770 mm, 104,9690 mm): PTH pad 1 [GND] of J2
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(216,8570 mm, 133,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
     @(203,3070 mm, 95,9690 mm): PTH pad 2 [GND] of J4
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(219,3570 mm, 140,8690 mm): Zone [GND] on B.Cu, priority 0
+    @(216,8570 mm, 133,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
     @(203,3070 mm, 95,9690 mm): PTH pad 2 [GND] of J4
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error

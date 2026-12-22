@@ -1,15 +1,15 @@
 ** Drc report for 40_richa_c3_vlx.kicad_pcb **
-** Created on 2026-12-22T15:03:58+0100 **
+** Created on 2026-12-22T16:14:55+0100 **
 ** Report includes: Errors **
 
 ** Found 18 DRC violations **
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(219,3570 mm, 150,8690 mm): Zone [GND] on B.Cu, priority 0
+    @(216,8570 mm, 143,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
     @(202,8770 mm, 110,0690 mm): PTH pad 2 [GND] of J1
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(216,8570 mm, 143,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(219,3570 mm, 150,8690 mm): Zone [GND] on B.Cu, priority 0
     @(202,8770 mm, 110,0690 mm): PTH pad 2 [GND] of J1
 [track_width]: Track width (board setup constraints min width 0,2000 mm; actual 0,1800 mm)
     Rule: netclass 'Default'; error
