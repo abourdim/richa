@@ -1,0 +1,10 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C2",0805,2,100nF,
+"D1, D2, D3, D4",led_tx1812cxa_5050,4,led_tx1812cxa_5050,
+"J1, J2","TerminalBlock_Phoenix_MPT-0,5-3-2.54_1x03_P2.54mm_Horizontal",2,Screw_Terminal_01x03,
+J3,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,Conn_01x02_Pin,
+J4,"TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",1,Screw_Terminal_01x02,
+R1,0805,1,10K,
+R2,0805,1,1K,
+R3,0805,1,4K7,
+U1,MODULE_ESP32-C3_SUPERMINI,1,ESP32-C3_SUPERMINI,

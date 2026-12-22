@@ -1,0 +1,42 @@
+ERC report (2026-12-22T15:02:50+0100, Encoding UTF8)
+Report includes: Errors
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(62,23 mm, 54,61 mm): Symbol D1 Pin 1 [VDD, Input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(82,55 mm, 54,61 mm): Symbol D1 Pin 4 [DIN, Power input, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(82,55 mm, 62,23 mm): Symbol D1 Pin 3 [GND, Output, Line]
+    @(109,22 mm, 62,23 mm): Symbol D2 Pin 3 [GND, Output, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(109,22 mm, 54,61 mm): Symbol D2 Pin 4 [DIN, Power input, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(109,22 mm, 62,23 mm): Symbol D2 Pin 3 [GND, Output, Line]
+    @(138,43 mm, 62,23 mm): Symbol D3 Pin 3 [GND, Output, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(138,43 mm, 54,61 mm): Symbol D3 Pin 4 [DIN, Power input, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(138,43 mm, 62,23 mm): Symbol D3 Pin 3 [GND, Output, Line]
+    @(167,64 mm, 62,23 mm): Symbol D4 Pin 3 [GND, Output, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(135,89 mm, 88,90 mm): Symbol U1 Pin 5V [5V, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(135,89 mm, 91,44 mm): Symbol U1 Pin 3.3 [3V3, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(167,64 mm, 54,61 mm): Symbol D4 Pin 4 [DIN, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(135,89 mm, 116,84 mm): Symbol U1 Pin G [GND, Power input, Line]
+
+ ** ERC messages: 11  Errors 11  Warnings 0

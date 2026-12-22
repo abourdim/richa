@@ -1,0 +1,69 @@
+** Drc report for richa_keys.kicad_pcb **
+** Created on 2026-12-22T15:02:35+0100 **
+** Report includes: Errors **
+
+** Found 15 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(216,8570 mm, 147,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(207,8700 mm, 126,2000 mm): Pad 2 [GND] of C7 on F.Cu
+[track_width]: Track width (board setup constraints min width 0,2000 mm; actual 0,1800 mm)
+    Rule: netclass 'Default'; error
+    @(205,1530 mm, 94,5815 mm): Track [GND] on B.Cu, length 0,1650 mm
+[track_width]: Track width (board setup constraints min width 0,2000 mm; actual 0,1800 mm)
+    Rule: netclass 'Default'; error
+    @(205,0363 mm, 94,6982 mm): Track [GND] on B.Cu, length 0,4793 mm
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(210,1200 mm, 126,2000 mm): Footprint C8
+    @(206,9200 mm, 126,2000 mm): Footprint C7
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 108,0190 mm): Footprint SW1
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(206,6570 mm, 100,1815 mm): Footprint R1
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3570 mm, 100,1815 mm): Footprint R2
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3445 mm, 103,4690 mm): Footprint R4
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(205,5770 mm, 92,9690 mm): Footprint J2
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(205,5770 mm, 92,9690 mm): Footprint J2
+    @(205,3070 mm, 95,9690 mm): Footprint J1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+    @(209,1570 mm, 92,5190 mm): Footprint C1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+    @(202,0570 mm, 100,1815 mm): Footprint R3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+    @(209,1570 mm, 96,2190 mm): Footprint C2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 101,8790 mm): Footprint U1
+    @(205,3070 mm, 95,9690 mm): Footprint J1
+[zones_intersect]: Copper zones intersect (intersecting zones must have distinct priorities)
+    Local override; error
+    @(216,8570 mm, 147,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(219,3570 mm, 154,8690 mm): Zone [GND] on B.Cu, priority 0
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

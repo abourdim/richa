@@ -1,0 +1,107 @@
+** Drc report for 31_richa_c3_move.kicad_pcb **
+** Created on 2026-12-22T15:02:31+0100 **
+** Report includes: Errors **
+
+** Found 24 DRC violations **
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(142,6065 mm, 67,9356 mm): Segment on F.Mask
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(142,7126 mm, 67,9895 mm): Segment on F.Mask
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(142,7425 mm, 68,0310 mm): Segment on F.Mask
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(143,4561 mm, 68,6157 mm): Arc on F.Mask
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(143,7467 mm, 68,1251 mm): Arc on F.Mask
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(140,0015 mm, 68,4786 mm): Arc on F.Mask
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(140,8507 mm, 68,3203 mm): Arc on F.Mask
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(140,9507 mm, 68,3656 mm): Arc on F.Mask
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(140,7200 mm, 73,5000 mm): PTH pad 2 [GND] of J3
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(138,1200 mm, 77,6500 mm): Pad 3 [GND] of U2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(138,1200 mm, 81,5500 mm): Pad 9 [GND] of U2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(148,1825 mm, 95,6000 mm): Pad 2 [GND] of U4 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 168,2908 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(140,4500 mm, 71,0500 mm): PTH pad 2 [GND] of J4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(146,6000 mm, 70,1500 mm): Footprint C1
+    @(141,7200 mm, 80,2400 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(146,6000 mm, 73,6500 mm): Footprint C2
+    @(141,7200 mm, 80,2400 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(142,7200 mm, 73,5000 mm): Footprint J3
+    @(141,7200 mm, 80,2400 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(142,7200 mm, 73,5000 mm): Footprint J3
+    @(142,9900 mm, 71,0500 mm): Footprint J4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(137,3000 mm, 88,0600 mm): Footprint J1
+    @(141,7200 mm, 80,2400 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(137,3000 mm, 88,0600 mm): Footprint J1
+    @(143,6000 mm, 88,0600 mm): Footprint J2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(149,3200 mm, 99,8000 mm): Footprint C6
+    @(146,1200 mm, 99,8000 mm): Footprint C5
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(137,0000 mm, 73,5875 mm): Footprint R1
+    @(141,7200 mm, 80,2400 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(141,7200 mm, 79,9250 mm): Footprint U2
+    @(141,7200 mm, 80,2400 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(141,7200 mm, 80,2400 mm): Footprint U1
+    @(143,6000 mm, 88,0600 mm): Footprint J2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(141,7200 mm, 80,2400 mm): Footprint U1
+    @(142,9900 mm, 71,0500 mm): Footprint J4
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

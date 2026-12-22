@@ -1,0 +1,35 @@
+** Drc report for 34_richa_c3_servo_sonar.kicad_pcb **
+** Created on 2026-12-22T15:03:04+0100 **
+** Report includes: Errors **
+
+** Found 6 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(135,4570 mm, 31,9690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(170,1570 mm, 42,8190 mm): PTH pad 2 [GND] of J9
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(135,4570 mm, 31,9690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(170,1570 mm, 42,8190 mm): PTH pad 2 [GND] of J9
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(135,4570 mm, 31,9690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(163,2970 mm, 47,8540 mm): PTH pad 1 [GND] of BB1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(135,4570 mm, 31,9690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(161,6570 mm, 42,8190 mm): PTH pad 2 [GND] of J8
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(172,1570 mm, 42,8190 mm): Footprint J9
+    @(172,4270 mm, 40,3690 mm): Footprint J11
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(163,9270 mm, 40,3690 mm): Footprint J10
+    @(163,6570 mm, 42,8190 mm): Footprint J8
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,10 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+BB1,oled_128X64_no_holes,1,oled_128x32,
+"C1, C2",0805,2,100nF,
+J1,"TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",1,Screw_Terminal_01x02,
+J2,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,Conn_01x02_Pin,
+"R1, R4, R5",0805,3,10K,
+R2,0805,1,4K7,
+R3,0805,1,1K,
+U1,MODULE_ESP32-C3_SUPERMINI,1,ESP32-C3_SUPERMINI,
+bz1,buzz_8x14,1,buzz_8x14,

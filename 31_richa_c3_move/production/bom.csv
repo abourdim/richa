@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C2",0805,2,100nF,
+"J1, J2, J4","TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",3,Screw_Terminal_01x02,
+J3,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,Conn_01x02_Pin,
+R1,0805,1,10k,
+U1,MODULE_ESP32-C3_SUPERMINI,1,ESP32-C3_SUPERMINI,
+U2,SSOP-24_5.3x8.2mm_P0.65mm,1,TB6612FNG,

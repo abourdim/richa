@@ -1,0 +1,35 @@
+** Drc report for 33_richa_c3_oled.kicad_pcb **
+** Created on 2026-12-22T15:02:48+0100 **
+** Report includes: Errors **
+
+** Found 6 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(205,5770 mm, 89,5790 mm): Footprint J1
+    @(204,3070 mm, 98,4890 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(205,5770 mm, 89,5790 mm): Footprint J1
+    @(205,3070 mm, 92,5790 mm): Footprint J2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 98,4890 mm): Footprint U1
+    @(209,1570 mm, 89,1290 mm): Footprint C1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 98,4890 mm): Footprint U1
+    @(209,1570 mm, 92,8290 mm): Footprint C2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 98,4890 mm): Footprint U1
+    @(205,3070 mm, 92,5790 mm): Footprint J2
+[zones_intersect]: Copper zones intersect (intersecting zones must have distinct priorities)
+    Local override; error
+    @(226,1570 mm, 133,3690 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(221,8570 mm, 140,3690 mm): Zone [GND] on B.Cu, priority 0
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
