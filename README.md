@@ -51,10 +51,41 @@ KiCad boards for the richa robot, built around the ESP32-C3 SuperMini.
 | 72_richa_c3_haptic | v1 (vibration motor) |
 | 73_richa_c3_sd | v1 (microSD (3.3V module)) |
 | 74_richa_c3_servo | v1 (one servo: SG90 cut-out + 2x M2 screw holes) |
+| 75_richa_c3_n20 | v1 (DRV8833 + 2 N20 encoders (no battery level)) |
+| 76_richa_c3_cservo | v1 (2 continuous-rotation servos) |
+| 77_richa_c3_pantilt | v1 (pan-tilt servos) |
+| 78_richa_c3_gripper | v1 (gripper servo + open/closed switches) |
+| 79_richa_c3_bumpers | v1 (4 bumper microswitches (JST-PH)) |
+| 80_richa_c3_tofarray | v1 (3x VL53L0X ToF array) |
+| 81_richa_c3_cliff | v1 (3 cliff IR sensors) |
+| 82_richa_c3_thermal | v1 (AMG8833 thermal camera) |
+| 83_richa_c3_compass | v1 (QMC5883L compass) |
+| 84_richa_c3_rain | v1 (rain sensor + water level (no battery level)) |
+| 85_richa_c3_air | v1 (SGP30 / ENS160 air quality) |
+| 86_richa_c3_lidar | v1 (VL53L1X lidar (4 m)) |
+| 87_richa_c3_lora | v1 (LoRa SX1278 RA-02 (SPI)) |
+| 88_richa_c3_nrf24 | v1 (nRF24L01 radio (SPI)) |
+| 89_richa_c3_rs485 | v1 (RS485 auto-direction (UART)) |
+| 90_richa_c3_buttons | v1 (4 arcade buttons (JST-XH)) |
+| 91_richa_c3_slider | v1 (60 mm slide pot) |
+| 92_richa_c3_solar | v1 (solar CN3791 + INA219) |
+| 93_richa_c3_rtc | v1 (DS3231 real-time clock) |
+| 94_richa_c3_tft | v1 (ST7789 240x240 colour TFT (SPI)) |
+| 95_richa_c3_cam | v1 (ESP32-CAM link (UART)) |
+| 96_richa_c3_voice | v1 (voice: INMP441 mic + MAX98357A amp (I2S)) |
+| 97_richa_c3_can | v1 (CAN bus SN65HVD230 (TWAI)) |
+| 98_richa_c3_usbhost | v1 (CH9350 USB host (UART)) |
+| 99_richa_c3_fuel | v1 (MAX17048 fuel gauge) |
+| 100_richa_c3_fan | v1 (fan / Peltier MOSFET + NTC) |
+| 101_richa_c3_laser | v1 (laser + light sensor (tripwire)) |
+| 102_richa_c3_sonar3 | v1 (3x HC-SR04 ultrasonic array) |
+| 103_richa_c3_arm | v1 (robot arm: PCA9685 chip + 6 servo headers) |
 
-Boards 44-74 each have one full version: tabs, red/green LEDs, debug OLED socket, TP4056 charger and AP2112K-3.3 regulator (54 has a 2S battery instead).
+Boards 44-103 each have one full version: tabs, red/green LEDs, debug OLED socket, TP4056 charger and AP2112K-3.3 regulator (54 has a 2S battery instead).
 
 ![Boards 44-74](boards_44_74_overview_2026-12-23.png)
+
+![Boards 75-103](boards_75_103_overview_2026-12-23.png)
 
 ## Version suffixes
 
