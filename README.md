@@ -20,6 +20,41 @@ KiCad boards for the richa robot, built around the ESP32-C3 SuperMini.
 | 41_richa_c3_pot | v1 (RK09K pot), v1_oled, v1_tp4056, v1_oled_tp4056, v1_ip5306, v1_oled_ip5306 |
 | 42_richa_c3_2oled | v1 (two OLED eyes + VL53L0X) |
 | 43_richa_c3_relay | v1 (SRD-05VDC relay) |
+| 44_richa_c3_line | v1 (5x TCRT5000 line sensors (digital)) |
+| 45_richa_c3_imu | v1 (MPU6050 IMU) |
+| 46_richa_c3_env | v1 (BME280 + BH1750) |
+| 47_richa_c3_sound | v1 (MAX4466 microphone) |
+| 48_richa_c3_colour | v1 (TCS34725 colour sensor) |
+| 49_richa_c3_audio | v1 (MAX98357A I2S amplifier) |
+| 50_richa_c3_encoder | v1 (EC11 rotary encoder) |
+| 51_richa_c3_touch | v1 (4x TTP223 touch pads) |
+| 52_richa_c3_ir | v1 (VS1838B IR receiver + IR LED) |
+| 53_richa_c3_stepper | v1 (2x stepper driver sockets (no battery level)) |
+| 54_richa_c3_power | v1 (2S battery hub: buck, INA219, switch (no TP4056)) |
+| 55_richa_c3_wheels | v1 (2x wheel encoders) |
+| 56_richa_c3_grove | v1 (4x Grove I2C ports) |
+| 57_richa_c3_gps | v1 (GPS (UART)) |
+| 58_richa_c3_servo16 | v1 (PCA9685 16 servos + servo power terminal) |
+| 59_richa_c3_gpio16 | v1 (MCP23017 16-pin GPIO expander) |
+| 60_richa_c3_keypad | v1 (PCF8574 keypad) |
+| 61_richa_c3_matrix | v1 (WS2812 LED matrix) |
+| 62_richa_c3_score | v1 (TM1637 score display) |
+| 63_richa_c3_epaper | v1 (e-paper (SPI)) |
+| 64_richa_c3_gesture | v1 (APDS-9960 gesture) |
+| 65_richa_c3_rfid | v1 (PN532 RFID) |
+| 66_richa_c3_weight | v1 (HX711 weight) |
+| 67_richa_c3_heart | v1 (MAX30102 heart rate) |
+| 68_richa_c3_gas | v1 (MQ gas sensor (heater needs 5V)) |
+| 69_richa_c3_magnet | v1 (A3144 Hall + reed switch) |
+| 70_richa_c3_mosfet | v1 (2x MOSFET load switches) |
+| 71_richa_c3_garden | v1 (soil probe + pump switch) |
+| 72_richa_c3_haptic | v1 (vibration motor) |
+| 73_richa_c3_sd | v1 (microSD (3.3V module)) |
+| 74_richa_c3_servo | v1 (one servo: SG90 cut-out + 2x M2 screw holes) |
+
+Boards 44-74 each have one full version: tabs, red/green LEDs, debug OLED socket, TP4056 charger and AP2112K-3.3 regulator (54 has a 2S battery instead).
+
+![Boards 44-74](boards_44_74_overview_2026-12-23.png)
 
 ## Version suffixes
 

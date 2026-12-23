@@ -1,0 +1,123 @@
+ERC report (2026-12-23T07:59:13+0100, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(190,50 mm, 184,15 mm): Symbol U1 Pin 5V [5V, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(190,50 mm, 186,69 mm): Symbol U1 Pin 3.3 [3V3, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(190,50 mm, 212,09 mm): Symbol U1 Pin G [GND, Power input, Line]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(82,55 mm, 180,34 mm): Symbol #PWR022 [GND]
+[lib_symbol_mismatch]: Symbol 'LED' doesn't match copy in library 'Device'
+    ; warning
+    @(86,36 mm, 180,34 mm): Symbol D1 [LED]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(82,55 mm, 190,50 mm): Symbol #PWR023 [GND]
+[lib_symbol_mismatch]: Symbol 'LED' doesn't match copy in library 'Device'
+    ; warning
+    @(86,36 mm, 190,50 mm): Symbol D2 [LED]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(105,41 mm, 218,44 mm): Symbol #PWR008 [VCC]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(105,41 mm, 220,98 mm): Symbol R1 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(113,03 mm, 226,06 mm): Symbol R2 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(105,41 mm, 231,14 mm): Symbol R3 [R_Small]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(105,41 mm, 233,68 mm): Symbol #PWR009 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library '01_ESP32-C3_SUPERMINI'.
+    ; warning
+    @(172,72 mm, 196,85 mm): Symbol U1 [ESP32-C3_SUPERMINI]
+[lib_symbol_issues]: The current configuration does not include the symbol library '01_ESP32-C3_SUPERMINI'
+    ; warning
+    @(172,72 mm, 196,85 mm): Symbol U1 [ESP32-C3_SUPERMINI]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(190,50 mm, 184,15 mm): Symbol #PWR002 [VCC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(190,50 mm, 186,69 mm): Symbol #PWR001 [3V3]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(165,10 mm, 224,79 mm): Symbol #PWR006 [VCC]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(165,10 mm, 229,87 mm): Symbol #PWR007 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(190,50 mm, 212,09 mm): Symbol #PWR003 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(180,34 mm, 224,79 mm): Symbol #PWR004 [3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(234,95 mm, 171,45 mm): Symbol #PWR014 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(180,34 mm, 229,87 mm): Symbol #PWR005 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(241,30 mm, 170,18 mm): Symbol J5 [Battery_2S]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(234,95 mm, 204,47 mm): Symbol #PWR024 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(234,95 mm, 207,01 mm): Symbol #PWR025 [3V3]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(237,49 mm, 233,68 mm): Symbol #PWR010 [VCC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(287,02 mm, 170,18 mm): Symbol SW1 [Slide_switch]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(237,49 mm, 236,22 mm): Symbol #PWR011 [GND]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(237,49 mm, 245,11 mm): Symbol #PWR012 [VCC]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(237,49 mm, 247,65 mm): Symbol #PWR013 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(325,12 mm, 163,83 mm): Symbol #PWR015 [3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(325,12 mm, 166,37 mm): Symbol #PWR016 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(332,74 mm, 170,18 mm): Symbol J6 [INA219]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(370,84 mm, 168,91 mm): Symbol #PWR017 [GND]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(370,84 mm, 171,45 mm): Symbol #PWR018 [VCC]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(370,84 mm, 173,99 mm): Symbol #PWR019 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(378,46 mm, 170,18 mm): Symbol J7 [Buck]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(469,90 mm, 173,99 mm): Symbol #PWR020 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(515,62 mm, 172,72 mm): Symbol #PWR021 [GND]
+
+ ** ERC messages: 39  Errors 3  Warnings 36
