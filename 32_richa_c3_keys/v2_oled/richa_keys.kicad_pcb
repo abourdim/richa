@@ -15196,7 +15196,7 @@
 		(layer "Edge.Cuts")
 		(uuid "3c240c12-d6a3-4c80-b138-2ebf7efafa54")
 	)
-	(gr_text "richa_c3_keys\nv1 07/09/2024\nid_32"
+	(gr_text "richa_c3_keys\nv2_oled 22/12/2026\nid_32"
 		(at 202.157 113.069 0)
 		(layer "F.SilkS")
 		(uuid "f5eaa2e7-57ac-4895-bd7f-5c1559f91f08")
@@ -15266,7 +15266,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "richa_c3_keys\nv1 07/09/2024\nid_32"
+	(gr_text "richa_c3_keys\nv2_oled 22/12/2026\nid_32"
 		(at 206.957 109.769 0)
 		(layer "B.SilkS")
 		(uuid "88a11fa8-364d-4c05-8d18-71c68261f561")

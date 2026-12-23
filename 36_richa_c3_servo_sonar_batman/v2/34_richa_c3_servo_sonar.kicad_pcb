@@ -24113,7 +24113,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "richa_c3_sevo_motor\nv1 27/10/2024 - id - 36"
+	(gr_text "richa_c3_sevo_motor\nv2 22/12/2026 - id - 36"
 		(at 200.357 111.769 180)
 		(layer "B.SilkS")
 		(uuid "88a11fa8-364d-4c05-8d18-71c68261f561")

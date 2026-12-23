@@ -62519,7 +62519,7 @@
 		(layer "User.1")
 		(uuid "f53aef2b-fce4-4ec6-a4ce-ede7131473b8")
 	)
-	(gr_text "richa_c3_move_l9110s\nv1 - 07/09/2024\nid-39"
+	(gr_text "richa_c3_move_l9110s\nv1_ip5306 - 22/12/2026\nid-39"
 		(at 147.1 68.4 0)
 		(layer "F.SilkS")
 		(uuid "1aa2f0c5-792d-4ded-bb2c-45d24c62bdbc")
@@ -62543,7 +62543,7 @@
 			)
 		)
 	)
-	(gr_text "richa_c3_move_l9110s\nv1 - 07/09/2024\nid-39"
+	(gr_text "richa_c3_move_l9110s\nv1_ip5306 - 22/12/2026\nid-39"
 		(at 144.7 86.4 0)
 		(layer "B.SilkS")
 		(uuid "59db2c21-0a51-40cc-8367-22b1639ee3c8")

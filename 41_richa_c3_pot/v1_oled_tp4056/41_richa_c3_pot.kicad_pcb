@@ -16464,7 +16464,7 @@
 		(layer "Edge.Cuts")
 		(uuid "c4add92c-c1ef-4ad6-acf6-f899888245fc")
 	)
-	(gr_text "richa_c3_pot\nv1 07/09/2024\nid_41"
+	(gr_text "richa_c3_pot\nv1_oled_tp4056 22/12/2026\nid_41"
 		(at 202.157 113.069 0)
 		(layer "F.SilkS")
 		(uuid "f5eaa2e7-57ac-4895-bd7f-5c1559f91f08")
@@ -16556,7 +16556,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "richa_c3_pot\nv1 07/09/2024\nid_41"
+	(gr_text "richa_c3_pot\nv1_oled_tp4056 22/12/2026\nid_41"
 		(at 206.957 109.769 0)
 		(layer "B.SilkS")
 		(uuid "88a11fa8-364d-4c05-8d18-71c68261f561")

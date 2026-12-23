@@ -25594,7 +25594,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "richa_c3_vlx\nv1 27/10/2024 - id - 40"
+	(gr_text "richa_c3_vlx\nv1_tp4056 22/12/2026 - id - 40"
 		(at 200.357 111.769 180)
 		(layer "B.SilkS")
 		(uuid "88a11fa8-364d-4c05-8d18-71c68261f561")
