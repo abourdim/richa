@@ -80,6 +80,13 @@ KiCad boards for the richa robot, built around the ESP32-C3 SuperMini.
 | 101_richa_c3_laser | v1 (laser + light sensor (tripwire)) |
 | 102_richa_c3_sonar3 | v1 (3x HC-SR04 ultrasonic array) |
 | 103_richa_c3_arm | v1 (robot arm: PCA9685 chip + 6 servo headers) |
+| 104_richa_c3_move_i2c | v1 (31 move + IP5306_I2C charger) |
+| 105_richa_c3_keys_i2c | v1 (32 keys + IP5306_I2C charger) |
+| 106_richa_c3_pannel_i2c | v1 (33 pannel + IP5306_I2C charger) |
+| 107_richa_c3_batman_i2c | v1 (36 servo sonar batman + IP5306_I2C charger) |
+| 108_richa_c3_move_l9110s_i2c | v1 (39 move L9110S + IP5306_I2C charger) |
+| 109_richa_c3_vlx_i2c | v1 (40 VL53L0X + IP5306_I2C charger) |
+| 110_richa_c3_pot_i2c | v1 (41 potentiometer + IP5306_I2C charger) |
 
 Boards 44-103 each have one full version: tabs, red/green LEDs, debug OLED socket, TP4056 charger and AP2112K-3.3 regulator (54 has a 2S battery instead).
 
@@ -87,12 +94,17 @@ Boards 44-103 each have one full version: tabs, red/green LEDs, debug OLED socke
 
 ![Boards 75-103](boards_75_103_overview_2026-12-23.png)
 
+Boards 104-110 copy the IP5306 versions of 31, 32, 33 pannel, 36, 39, 40 and 41 (LEDs, debug OLED socket) with the IP5306_I2C chip (LCSC C488349) and a 1S Li-ion / LiPo battery. The chip sits on the ESP32 I2C bus at address 0x75 (0xEA 8-bit): SCL pin 2 = GPIO9, SDA pin 3 = GPIO8, with 2k2 pull-ups to 3V3. 109 shares the VL53L0X bus (GPIO21/GPIO20) and its 4k7 pull-ups. IRQ (pin 4) is not connected. Firmware: set reg 0x00 bit 1 = 1 to keep the 5V boost on at light load.
+
+![Boards 104-110](boards_104_110_overview_2026-12-23.png)
+
 ## Version suffixes
 
 - **LED version** (v2 / v3 / v1 of new boards): mounting tabs from board 37, red LED plus green LED (wifi connected).
 - **_oled**: adds a right-angle 4-pin socket (GND VCC SCL SDA) on the edge opposite the power connector, for a debug OLED.
 - **_tp4056**: TP4056 charger (no battery protection, use a protected cell) and AP2112K-3.3 regulator. The battery is VCC.
 - **_ip5306**: IP5306 charger with 5V boost (VCC) and AP2112K-3.3 regulator. Press KEY to wake it.
+- **_i2c** (boards 104-110): IP5306_I2C instead of IP5306, so the ESP32 can read charge state and set the boost over I2C.
 
 Charger versions charge through the SuperMini's USB port.
 Each new version folder has `render_top.png`, `schematic.pdf` and its ERC/DRC reports.

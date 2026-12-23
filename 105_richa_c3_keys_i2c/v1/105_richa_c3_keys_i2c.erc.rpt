@@ -1,0 +1,189 @@
+ERC report (2026-12-23T16:44:39+0100, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(180,34 mm, 124,46 mm): Symbol U1 Pin 3.3 [3V3, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(154,94 mm, 162,56 mm): Symbol #PWR006 Hidden pin 1 [VCC, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(180,34 mm, 149,86 mm): Symbol U1 Pin G [GND, Power input, Line]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(63,50 mm, 73,66 mm): Symbol #PWR020 [GND]
+[lib_symbol_mismatch]: Symbol 'LED' doesn't match copy in library 'Device'
+    ; warning
+    @(67,31 mm, 73,66 mm): Symbol D1 [LED]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(63,50 mm, 83,82 mm): Symbol #PWR021 [GND]
+[lib_symbol_mismatch]: Symbol 'LED' doesn't match copy in library 'Device'
+    ; warning
+    @(67,31 mm, 83,82 mm): Symbol D2 [LED]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(87,63 mm, 121,92 mm): Symbol #PWR018 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(100,33 mm, 111,76 mm): Symbol #PWR019 [3V3]
+[footprint_link_issues]: Footprint 'SW_Push_1P1T_NO_6x6mm_H9.5mm' not found in library 'Button_Switch_SMD'.
+    ; warning
+    @(92,71 mm, 121,92 mm): Symbol SW1 [SW_Omron_B3FS]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(87,63 mm, 148,59 mm): Symbol #PWR008 [VCC]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(87,63 mm, 151,13 mm): Symbol R1 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(95,25 mm, 156,21 mm): Symbol R2 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(87,63 mm, 161,29 mm): Symbol R3 [R_Small]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(87,63 mm, 163,83 mm): Symbol #PWR009 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library '01_ESP32-C3_SUPERMINI'.
+    ; warning
+    @(162,56 mm, 134,62 mm): Symbol U1 [ESP32-C3_SUPERMINI]
+[lib_symbol_issues]: The current configuration does not include the symbol library '01_ESP32-C3_SUPERMINI'
+    ; warning
+    @(162,56 mm, 134,62 mm): Symbol U1 [ESP32-C3_SUPERMINI]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(69,85 mm, 199,39 mm): Symbol #PWR040 [VCC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(180,34 mm, 121,92 mm): Symbol #PWR002 [vusb]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(82,55 mm, 201,93 mm): Symbol U3 [AP2112K-3.3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(180,34 mm, 124,46 mm): Symbol #PWR001 [3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(92,71 mm, 199,39 mm): Symbol #PWR041 [3V3]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(64,77 mm, 212,09 mm): Symbol #PWR043 [VCC]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(92,71 mm, 204,47 mm): Symbol #PWR042 [GND]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(154,94 mm, 162,56 mm): Symbol #PWR006 [VCC]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(64,77 mm, 217,17 mm): Symbol #PWR044 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(154,94 mm, 167,64 mm): Symbol #PWR007 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(180,34 mm, 149,86 mm): Symbol #PWR003 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(100,33 mm, 212,09 mm): Symbol #PWR045 [3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(170,18 mm, 162,56 mm): Symbol #PWR004 [3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(170,18 mm, 167,64 mm): Symbol #PWR005 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(100,33 mm, 217,17 mm): Symbol #PWR046 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(224,79 mm, 85,09 mm): Symbol #PWR022 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(224,79 mm, 87,63 mm): Symbol #PWR023 [3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(219,71 mm, 123,19 mm): Symbol #PWR031 [3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(227,33 mm, 123,19 mm): Symbol #PWR030 [3V3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(245,11 mm, 124,46 mm): Symbol #PWR024 [vusb]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(229,87 mm, 152,40 mm): Symbol #PWR032 [vusb]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(237,49 mm, 142,24 mm): Symbol SW2 [KEY]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(245,11 mm, 129,54 mm): Symbol #PWR025 [vbat]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(229,87 mm, 157,48 mm): Symbol #PWR033 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(237,49 mm, 147,32 mm): Symbol #PWR029 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(240,03 mm, 152,40 mm): Symbol #PWR034 [vbat]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(255,27 mm, 129,54 mm): Symbol U2 [IP5306_I2C]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(240,03 mm, 157,48 mm): Symbol #PWR035 [GND]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(250,19 mm, 152,40 mm): Symbol #PWR036 [VCC]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(265,43 mm, 124,46 mm): Symbol #PWR026 [VCC]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(228,60 mm, 184,15 mm): Symbol #PWR010 [vbat]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(228,60 mm, 186,69 mm): Symbol #PWR011 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(250,19 mm, 157,48 mm): Symbol #PWR037 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(265,43 mm, 132,08 mm): Symbol #PWR027 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(228,60 mm, 195,58 mm): Symbol #PWR012 [vbat]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(260,35 mm, 152,40 mm): Symbol #PWR038 [VCC]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(228,60 mm, 198,12 mm): Symbol #PWR013 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(222,25 mm, 207,01 mm): Symbol #PWR014 [vbat]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(260,35 mm, 157,48 mm): Symbol #PWR039 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(278,13 mm, 125,73 mm): Symbol L1 [L]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(227,33 mm, 207,01 mm): Symbol #FLG015 [PWR_FLAG]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(281,94 mm, 125,73 mm): Symbol #PWR028 [vbat]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(234,95 mm, 207,01 mm): Symbol #PWR016 [vusb]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(240,03 mm, 207,01 mm): Symbol #FLG017 [PWR_FLAG]
+
+ ** ERC messages: 61  Errors 3  Warnings 58
