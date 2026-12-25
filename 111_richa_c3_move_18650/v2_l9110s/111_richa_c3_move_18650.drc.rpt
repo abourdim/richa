@@ -1,0 +1,35 @@
+** Drc report for 111_richa_c3_move_18650.kicad_pcb **
+** Created on 2026-12-24T13:58:50+0100 **
+** Report includes: Errors **
+
+** Found 4 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 199,7185 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(133,1750 mm, 117,7350 mm): Pad 2 [GND] of C3 on F.Cu
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(139,9200 mm, 95,1200 mm): Footprint SW2
+    @(141,7200 mm, 65,5000 mm): Footprint BT2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(139,9200 mm, 95,1200 mm): Footprint SW2
+    @(141,7200 mm, 65,5000 mm): Footprint BT1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(141,7200 mm, 65,5000 mm): Footprint BT2
+    @(141,7200 mm, 65,5000 mm): Footprint BT1
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134,2600 mm, 109,2700 mm): Pad 7 [Net-(U1-GPIO4)] of U2 on F.Cu
+    @(149,3400 mm, 77,9600 mm): PTH pad 4 [Net-(U1-GPIO4)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141,0433 mm, 117,7800 mm): Pad 8 [Net-(SW2-COM)] of U4 on F.Cu
+    @(141,9200 mm, 95,1200 mm): PTH pad 2 [Net-(SW2-COM)] of SW2
+
+** Found 0 Footprint errors **
+
+** End of Report **

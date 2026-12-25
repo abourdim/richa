@@ -1,0 +1,105 @@
+ERC report (2026-12-25T09:05:33+0100, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(120,65 mm, 80,01 mm): Symbol R1 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(120,65 mm, 87,63 mm): Symbol R3 [R_Small]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(120,65 mm, 91,44 mm): Symbol #PWR05 [GND]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(127,00 mm, 83,82 mm): Symbol R2 [R_Small]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(35,56 mm, 165,10 mm): Symbol #PWR013 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(34,29 mm, 179,07 mm): Symbol #PWR015 [GND]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(53,65 mm, 197,46 mm): Symbol J5 Pin 1 [GND, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(60,00 mm, 200,00 mm): Symbol J5 [Servo]
+[lib_symbol_mismatch]: Symbol 'LED' doesn't match copy in library 'Device'
+    ; warning
+    @(162,56 mm, 135,89 mm): Symbol D1 [LED]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(168,91 mm, 138,43 mm): Symbol #PWR011 [GND]
+[lib_symbol_mismatch]: Symbol 'LED' doesn't match copy in library 'Device'
+    ; warning
+    @(162,56 mm, 146,05 mm): Symbol D2 [LED]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(99,37 mm, 197,46 mm): Symbol J6 Pin 1 [GND, Passive, Line]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(168,91 mm, 148,59 mm): Symbol #PWR018 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library '01_ESP32-C3_SUPERMINI'.
+    ; warning
+    @(201,93 mm, 100,33 mm): Symbol U1 [ESP32-C3_SUPERMINI]
+[lib_symbol_issues]: The current configuration does not include the symbol library '01_ESP32-C3_SUPERMINI'
+    ; warning
+    @(201,93 mm, 100,33 mm): Symbol U1 [ESP32-C3_SUPERMINI]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(105,72 mm, 200,00 mm): Symbol J6 [Servo]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(226,06 mm, 90,17 mm): Symbol #PWR04 [3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(220,98 mm, 116,84 mm): Symbol #PWR09 [GND]
+[lib_symbol_mismatch]: Symbol 'VCC' doesn't match copy in library 'power'
+    ; warning
+    @(262,89 mm, 87,63 mm): Symbol #PWR03 [VCC]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(262,89 mm, 95,25 mm): Symbol #PWR06 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'tinkerforge'
+    ; warning
+    @(262,89 mm, 109,22 mm): Symbol #PWR08 [3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(262,89 mm, 116,84 mm): Symbol #PWR010 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(309,88 mm, 73,66 mm): Symbol U2 [TPS565208]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(309,88 mm, 165,10 mm): Symbol U3 [AP2112K-3.3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(309,88 mm, 187,96 mm): Symbol #FLG01 [PWR_FLAG]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(345,44 mm, 142,24 mm): Symbol BT1 [Battery_1S]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(309,88 mm, 210,82 mm): Symbol #FLG04 [PWR_FLAG]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(381,00 mm, 50,80 mm): Symbol SW1 [Slide_switch]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(381,00 mm, 73,66 mm): Symbol L1 [L]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(345,44 mm, 187,96 mm): Symbol #FLG02 [PWR_FLAG]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(345,44 mm, 210,82 mm): Symbol #FLG05 [PWR_FLAG]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa'
+    ; warning
+    @(381,00 mm, 142,24 mm): Symbol BT2 [Battery_1S]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'richa_pwr'
+    ; warning
+    @(381,00 mm, 187,96 mm): Symbol #FLG03 [PWR_FLAG]
+
+ ** ERC messages: 33  Errors 0  Warnings 33

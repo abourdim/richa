@@ -1,0 +1,43 @@
+** Drc report for 112_richa_c3_move_2s.kicad_pcb **
+** Created on 2026-12-24T13:05:59+0100 **
+** Report includes: Errors **
+
+** Found 6 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 196,8161 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(138,1250 mm, 94,9700 mm): Pad 4 [GND] of U2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 2 spokes connected to isolated island)
+    Local override; error
+    @(242,5000 mm, 196,8161 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(137,9100 mm, 102,9000 mm): PTH pad 1 [GND] of J5
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 196,8161 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(158,9450 mm, 59,3150 mm): PTH pad 2 [GND] of J4
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 196,8161 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(138,1250 mm, 98,2200 mm): Pad 9 [GND] of U2 on F.Cu
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(152,5200 mm, 95,4500 mm): Footprint BT2
+    @(139,7200 mm, 57,2000 mm): Footprint SW2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(139,7200 mm, 57,2000 mm): Footprint SW2
+    @(130,9200 mm, 95,4500 mm): Footprint BT1
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145,3250 mm, 94,9700 mm): Pad 21 [Net-(U1-GPIO4)] of U2 on F.Cu
+    @(149,3450 mm, 77,8650 mm): PTH pad 4 [Net-(U1-GPIO4)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134,1050 mm, 72,7850 mm): PTH pad 6 [Net-(U1-GPIO6)] of U1
+    @(145,3250 mm, 94,3200 mm): Pad 22 [Net-(U1-GPIO6)] of U2 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

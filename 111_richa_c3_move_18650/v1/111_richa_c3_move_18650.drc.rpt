@@ -1,0 +1,55 @@
+** Drc report for 111_richa_c3_move_18650.kicad_pcb **
+** Created on 2026-12-24T13:42:28+0100 **
+** Report includes: Errors **
+
+** Found 6 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 199,7185 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(141,7200 mm, 135,5000 mm): PTH pad 2 [GND] of BT2
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(242,5000 mm, 199,7185 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(136,4917 mm, 110,2700 mm): Pad 3 [GND] of U2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(242,5000 mm, 199,7185 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(141,7200 mm, 135,5000 mm): PTH pad 2 [GND] of BT2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(139,9200 mm, 95,1200 mm): Footprint SW2
+    @(141,7200 mm, 65,5000 mm): Footprint BT2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(139,9200 mm, 95,1200 mm): Footprint SW2
+    @(141,7200 mm, 65,5000 mm): Footprint BT1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(141,7200 mm, 65,5000 mm): Footprint BT2
+    @(141,7200 mm, 65,5000 mm): Footprint BT1
+
+** Found 5 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143,6917 mm, 113,5200 mm): Pad 17 [Net-(U1-GPIO3)] of U2 on F.Cu
+    @(149,3400 mm, 80,5000 mm): PTH pad 3 [Net-(U1-GPIO3)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134,1000 mm, 72,8800 mm): PTH pad 6 [Net-(U1-GPIO6)] of U1
+    @(143,6917 mm, 110,2700 mm): Pad 22 [Net-(U1-GPIO6)] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134,1000 mm, 75,4200 mm): PTH pad 7 [Net-(U1-GPIO7)] of U1
+    @(138,2250 mm, 139,3375 mm): Pad 1 [Net-(U1-GPIO7)] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134,1000 mm, 83,0400 mm): PTH pad 10 [Net-(U1-GPIO10)] of U1
+    @(150,3050 mm, 139,3375 mm): Pad 1 [Net-(U1-GPIO10)] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147,4750 mm, 131,9700 mm): Track [VBAT_SENSE] on F.Cu, length 2,3335 mm
+    @(149,3400 mm, 88,1200 mm): PTH pad 0 [VBAT_SENSE] of U1
+
+** Found 0 Footprint errors **
+
+** End of Report **
