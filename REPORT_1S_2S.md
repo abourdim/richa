@@ -112,3 +112,18 @@ ERC err and DRC err count errors only; warnings are left out. Unrouted connectio
 | 102_richa_c3_sonar3 | [v2_18650](102_richa_c3_sonar3/v2_18650) | 0 | 19 | **1** | 38×88 | [v2_2s](102_richa_c3_sonar3/v2_2s) | 0 | 12 | 0 | 56×94 |
 | 103_richa_c3_arm | [v2_18650](103_richa_c3_arm/v2_18650) | 0 | 44 | **1** | 38×156 | [v2_2s](103_richa_c3_arm/v2_2s) | 0 | 41 | **1** | 56×88 |
 
+
+## Compact 1S versions (under 100 × 100 mm)
+
+Only three 1S versions were longer than 100 mm. Each one now has a compact copy in a new folder, and the old folders are unchanged. Each group of parts keeps its own layout and moves as one piece: the SuperMini goes just below the holder's top pins, small groups move into the free space, and the relay and the switches can turn 90°. Every compact version still has the M3 hole at the centre of the holder; 95 and 43 get it back. Nothing sits in front of the SuperMini's USB-C port.
+
+| Board | Before | Compact folder | Size (with tabs) | ERC errors | DRC errors | Unrouted connections |
+|---|---|---|---|---|---|---|
+| 103_richa_c3_arm | v2_18650, 38×156 | [v3_18650_compact](103_richa_c3_arm/v3_18650_compact) | 38×98 | 0 | 58 | 3 (GND) |
+| 95_richa_c3_cam | v2_18650, 38×111 | [v3_18650_compact](95_richa_c3_cam/v3_18650_compact) | 36×98 | 0 | 24 | 1 (GND) |
+| 43_richa_c3_relay | v1_18650, 32×115 | [v2_18650_compact](43_richa_c3_relay/v2_18650_compact) | 34×98 | 0 | 28 | 5 (4 GND, 1 vbat) |
+
+- **More errors than before:** they are mostly starved thermals, where the denser routing leaves fewer thermal spokes on GND pads. Board 103's 20 clearance errors come from the PCA9685 footprint itself, the same as before.
+- **Battery level:** these versions read it the same way as the other 1S versions, from the IP5306 level register over I2C.
+
+![compact](reports/compact_3_boards.png)

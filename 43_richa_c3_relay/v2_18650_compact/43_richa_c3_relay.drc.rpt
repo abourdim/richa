@@ -1,0 +1,468 @@
+** Drc report for 43_richa_c3_relay.kicad_pcb **
+** Created on 2026-12-26T12:15:40+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 119 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(212,1900 mm, 102,9890 mm): Pad 2 [GND] of SW1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(199,7720 mm, 119,1490 mm): Pad 2 [GND] of R5 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(209,1570 mm, 81,7040 mm): Pad 2 [GND] of C1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(209,1570 mm, 83,5040 mm): Pad 2 [GND] of C2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(201,4850 mm, 154,9640 mm): Pad 2 [GND] of C7 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(203,8350 mm, 154,9640 mm): Pad 2 [GND] of C8 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(204,3200 mm, 146,0190 mm): PTH pad 2 [GND] of BT1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(204,3200 mm, 144,0190 mm): PTH pad 2 [GND] of BT2
+[track_width]: Track width (board setup constraints min width 0,2000 mm; actual 0,1500 mm)
+    Rule: netclass 'Default'; error
+    @(198,5184 mm, 120,0526 mm): Track [relay_b] on F.Cu, length 0,2507 mm
+[track_width]: Track width (board setup constraints min width 0,2000 mm; actual 0,1500 mm)
+    Rule: netclass 'Default'; error
+    @(198,2677 mm, 120,0526 mm): Track [relay_b] on F.Cu, length 0,1228 mm
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(196,9900 mm, 109,6440 mm): Footprint SW2
+    @(204,3200 mm, 74,0190 mm): Footprint BT1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(196,9900 mm, 109,6440 mm): Footprint SW2
+    @(204,3200 mm, 74,0190 mm): Footprint BT2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(209,8150 mm, 115,6740 mm): Footprint D3
+    @(207,9720 mm, 119,9740 mm): Footprint D1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(206,6570 mm, 88,4165 mm): Footprint R1
+    @(204,3070 mm, 90,1140 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3570 mm, 88,4165 mm): Footprint R2
+    @(204,3070 mm, 90,1140 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(205,5770 mm, 81,2040 mm): Footprint J2
+    @(204,3070 mm, 90,1140 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(205,5770 mm, 81,2040 mm): Footprint J2
+    @(205,3070 mm, 84,2040 mm): Footprint J1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 90,1140 mm): Footprint U1
+    @(209,1570 mm, 80,7540 mm): Footprint C1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 90,1140 mm): Footprint U1
+    @(202,0570 mm, 88,4165 mm): Footprint R3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 90,1140 mm): Footprint U1
+    @(209,1570 mm, 84,4540 mm): Footprint C2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3070 mm, 90,1140 mm): Footprint U1
+    @(205,3070 mm, 84,2040 mm): Footprint J1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(204,3200 mm, 74,0190 mm): Footprint BT1
+    @(204,3200 mm, 74,0190 mm): Footprint BT2
+[zones_intersect]: Copper zones intersect (intersecting zones must have distinct priorities)
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on B.Cu, priority 0
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(197,1700 mm, 148,1190 mm): Rectangle on F.Silkscreen
+    @(195,7700 mm, 153,4190 mm): PCB text '3V3' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(197,1700 mm, 148,1190 mm): Rectangle on F.Silkscreen
+    @(197,1550 mm, 154,4040 mm): Segment of U3 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(195,6700 mm, 153,8690 mm): Rectangle on F.Silkscreen
+    @(204,3070 mm, 157,3700 mm): Reference field of J5
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(197,1700 mm, 148,1190 mm): Rectangle on F.Silkscreen
+    @(197,1550 mm, 154,3540 mm): Segment of U3 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(198,9750 mm, 154,3540 mm): Segment of U3 on F.Silkscreen
+    @(197,1700 mm, 148,1190 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(193,2200 mm, 113,3190 mm): PCB text 'ON/OFF' on F.Silkscreen
+    @(193,6700 mm, 101,8690 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(194,0000 mm, 105,6540 mm): Reference field of SW2
+    @(193,6700 mm, 101,8690 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(199,4200 mm, 101,8690 mm): Rectangle on F.Silkscreen
+    @(208,5150 mm, 105,0640 mm): Reference field of SW1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(199,4200 mm, 101,8690 mm): Rectangle on F.Silkscreen
+    @(204,3200 mm, 105,8690 mm): Reference field of H1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(208,9200 mm, 101,8690 mm): Rectangle on F.Silkscreen
+    @(208,5150 mm, 105,0640 mm): Reference field of SW1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(208,4700 mm, 108,1590 mm): PCB text 'KEY' on F.Silkscreen
+    @(208,5150 mm, 105,0640 mm): Reference field of SW1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(208,5300 mm, 104,1753 mm): Segment of C6 on F.Silkscreen
+    @(208,5150 mm, 105,0640 mm): Reference field of SW1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(214,6450 mm, 135,6640 mm): PCB text 'NC' on F.Silkscreen
+    @(214,2150 mm, 138,4640 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(207,3720 mm, 117,4740 mm): PCB text 'RELAY gpio_03' on F.Silkscreen
+    @(211,0850 mm, 115,6740 mm): Arc of D3 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(214,6450 mm, 125,6640 mm): PCB text 'NO' on F.Silkscreen
+    @(214,2150 mm, 129,4640 mm): Segment of K1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(198,3420 mm, 119,9740 mm): Reference field of R5
+    @(198,2945 mm, 120,2113 mm): Segment of R4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(211,0850 mm, 115,6740 mm): Arc of D3 on F.Silkscreen
+    @(207,3720 mm, 117,4740 mm): PCB text 'RELAY gpio_03' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(199,5200 mm, 101,4190 mm): PCB text 'CHG C' on F.Silkscreen
+    @(213,3070 mm, 101,4640 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(199,5200 mm, 101,4190 mm): PCB text 'CHG C' on F.Silkscreen
+    @(202,1570 mm, 101,3040 mm): PCB text 'richa_c3_relay
+v2_18650_compact 26/12/2026
+id_43' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(209,9570 mm, 71,8190 mm): PCB text '+' on F.Silkscreen
+    @(209,5200 mm, 71,1690 mm): PCB text 'I2C' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(209,9570 mm, 71,8190 mm): PCB text '+' on F.Silkscreen
+    @(209,4200 mm, 71,6190 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(203,8070 mm, 82,2040 mm): Segment of J1 on F.Silkscreen
+    @(204,7870 mm, 78,0440 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(204,8070 mm, 77,8440 mm): Segment of J1 on F.Silkscreen
+    @(204,7870 mm, 78,0440 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(204,7870 mm, 78,6040 mm): Segment of J2 on F.Silkscreen
+    @(203,8070 mm, 82,2040 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(204,7870 mm, 78,6040 mm): Segment of J2 on F.Silkscreen
+    @(204,8070 mm, 77,8440 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(207,3770 mm, 77,8040 mm): Segment of J2 on F.Silkscreen
+    @(207,3670 mm, 77,8440 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(207,3670 mm, 85,6640 mm): Segment of J1 on F.Silkscreen
+    @(207,3770 mm, 77,8040 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(207,3770 mm, 78,5440 mm): Segment of J2 on F.Silkscreen
+    @(207,3670 mm, 77,8440 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(207,3770 mm, 78,5440 mm): Segment of J2 on F.Silkscreen
+    @(207,3670 mm, 85,6640 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(207,3670 mm, 84,0640 mm): Segment of J1 on F.Silkscreen
+    @(207,1370 mm, 84,3640 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(201,2470 mm, 84,0640 mm): Segment of J1 on F.Silkscreen
+    @(201,4770 mm, 84,3640 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(202,1670 mm, 85,6640 mm): Segment of J1 on F.Silkscreen
+    @(207,1370 mm, 84,3640 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(206,1670 mm, 84,0640 mm): Segment of J1 on F.Silkscreen
+    @(207,1370 mm, 84,3640 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(206,4470 mm, 84,0640 mm): Segment of J1 on F.Silkscreen
+    @(207,1370 mm, 84,3640 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(197,8200 mm, 142,4190 mm): Footprint text of BT1 (-)
+    @(197,8200 mm, 140,4190 mm): Footprint text of BT2 (-)
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(193,8500 mm, 70,8690 mm): Segment of BT1 on B.Silkscreen
+    @(193,7000 mm, 146,7690 mm): Segment of BT2 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(214,7900 mm, 149,1690 mm): Segment of BT1 on B.Silkscreen
+    @(193,7000 mm, 146,7690 mm): Segment of BT2 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(193,8500 mm, 70,8690 mm): Segment of BT1 on B.Silkscreen
+    @(214,9400 mm, 71,2690 mm): Segment of BT2 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(214,7900 mm, 149,1690 mm): Segment of BT1 on B.Silkscreen
+    @(214,9400 mm, 71,2690 mm): Segment of BT2 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(197,8200 mm, 77,6190 mm): Footprint text of BT2 (+)
+    @(197,8200 mm, 77,6190 mm): Footprint text of BT1 (+)
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(192,5200 mm, 109,0190 mm): Reference field of BT2
+    @(192,6700 mm, 110,0190 mm): Reference field of BT1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207,3720 mm, 117,4740 mm): PCB text 'RELAY gpio_03' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214,6450 mm, 130,6640 mm): PCB text 'COM' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(206,9570 mm, 98,0040 mm): PCB text 'richa_c3_relay
+v2_18650_compact 26/12/2026
+id_43' on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204,3070 mm, 157,3700 mm): Reference field of J5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(208,5150 mm, 105,0640 mm): Reference field of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(199,8350 mm, 115,6740 mm): Reference field of R6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(197,6850 mm, 112,7140 mm): Reference field of D2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204,3200 mm, 105,8690 mm): Reference field of H1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198,3420 mm, 119,9740 mm): Reference field of R5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204,3570 mm, 85,8040 mm): Reference field of R2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207,1370 mm, 83,9040 mm): Segment of J2 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207,1370 mm, 84,3640 mm): Segment of J2 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(202,0070 mm, 80,1040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(202,0070 mm, 81,7040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(203,0070 mm, 80,1040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(203,0070 mm, 81,7040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(203,8070 mm, 82,2040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204,8070 mm, 77,8440 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204,8070 mm, 82,2040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205,6070 mm, 80,1040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205,6070 mm, 80,1040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(205,6070 mm, 81,7040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(206,1070 mm, 80,1040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(206,6070 mm, 80,1040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(206,6070 mm, 81,7040 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(193,7000 mm, 146,7690 mm): Segment of BT2 on B.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,4000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(202,1570 mm, 101,3040 mm): PCB text 'richa_c3_relay
+v2_18650_compact 26/12/2026
+id_43' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(195,7700 mm, 153,4190 mm): PCB text '3V3' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(197,2700 mm, 147,6690 mm): PCB text 'IP5306 I2C' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(199,5200 mm, 101,4190 mm): PCB text 'CHG C' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(209,5200 mm, 71,1690 mm): PCB text 'I2C' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(207,3720 mm, 117,4740 mm): PCB text 'RELAY gpio_03' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(193,2200 mm, 113,3190 mm): PCB text 'ON/OFF' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(208,4700 mm, 108,1590 mm): PCB text 'KEY' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(214,6450 mm, 125,6640 mm): PCB text 'NO' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(214,6450 mm, 130,6640 mm): PCB text 'COM' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(214,6450 mm, 135,6640 mm): PCB text 'NC' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0,8000 mm; actual 0,5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(206,9570 mm, 98,0040 mm): PCB text 'richa_c3_relay
+v2_18650_compact 26/12/2026
+id_43' on B.Silkscreen
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(206,6570 mm, 88,4165 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(204,3570 mm, 88,4165 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; warning
+    @(205,5770 mm, 81,2040 mm): Footprint J2
+[lib_footprint_issues]: The current configuration does not include the footprint library '01_ESP32-C3_SUPERMINI'.
+    Local override; warning
+    @(204,3070 mm, 90,1140 mm): Footprint U1
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.
+    Local override; warning
+    @(209,1570 mm, 80,7540 mm): Footprint C1
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'.
+    Local override; warning
+    @(202,0570 mm, 88,4165 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.
+    Local override; warning
+    @(209,1570 mm, 84,4540 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal' does not match copy in library 'Connector_JST'.
+    Local override; warning
+    @(205,3070 mm, 84,2040 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'mygraphics'.
+    Local override; warning
+    @(146,9570 mm, 130,2690 mm): Footprint G***
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(212,3200 mm, 71,5190 mm): Segment on Edge.Cuts
+    @(209,4200 mm, 71,6190 mm): Rectangle on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(193,3200 mm, 117,4690 mm): Segment on Edge.Cuts
+    @(193,2200 mm, 113,3190 mm): PCB text 'ON/OFF' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(196,3200 mm, 71,5190 mm): Segment on Edge.Cuts
+    @(209,9570 mm, 71,8190 mm): PCB text '+' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(193,8235 mm, 140,3626 mm): Segment on Edge.Cuts
+    @(193,8500 mm, 70,8690 mm): Segment of BT1 on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(214,8164 mm, 140,3626 mm): Segment on Edge.Cuts
+    @(214,7900 mm, 149,1690 mm): Segment of BT1 on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(193,7200 mm, 140,3490 mm): Segment on Edge.Cuts
+    @(193,7000 mm, 71,2690 mm): Segment of BT2 on B.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(214,8164 mm, 144,6754 mm): Segment on Edge.Cuts
+    @(214,9400 mm, 146,7690 mm): Segment of BT2 on B.Silkscreen
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(208,3006 mm, 82,7600 mm): Via [GND] on F.Cu - B.Cu
+
+** Found 5 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(203,3070 mm, 84,2040 mm): PTH pad 2 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203,3070 mm, 84,2040 mm): PTH pad 2 [GND] of J1
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(187,3200 mm, 71,5190 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203,6900 mm, 151,7990 mm): Pad 6 [vbat] of U2 on F.Cu
+    @(209,9550 mm, 151,2140 mm): Pad 2 [vbat] of L1 on F.Cu
+
+** Found 1 Footprint errors **
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(146,9570 mm, 130,2690 mm): Footprint G***
+
+** End of Report **
